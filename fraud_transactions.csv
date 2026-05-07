@@ -1,0 +1,13 @@
+transaction_id,customer_id,region,amount,status,time
+T001,C1001,Indiana,120,Approved,08:15
+T002,C1002,Florida,7200,Declined,08:30
+T003,C1003,Texas,85,Approved,09:10
+T004,C1004,California,15000,Approved,09:45
+T005,C1005,Indiana,40,Approved,10:00
+T006,C1006,Florida,9200,Declined,10:15
+T007,C1007,Ohio,300,Approved,11:00
+T008,C1008,New York,18500,Approved,11:30
+T009,C1009,Texas,75,Declined,12:00
+T010,C1010,Florida,6400,Declined,12:30
+T011,C1011,California,9800,Approved,13:00
+T012,C1012,Indiana,55,Approved,13:30
